@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+build/
+dist/
+*.spec
+!PDFWord.spec
+*.docx
+*.pdf
+PDFWord-排版检查-*.txt
